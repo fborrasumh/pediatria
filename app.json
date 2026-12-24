@@ -1,0 +1,190 @@
+{
+  "slug": "pediatria",
+  "name": "PediatrIA",
+  "tagline": "Sistema de aprendizaje de Pediatría I construido a partir de su guía docente",
+  "eyebrow": "Pediatría I · 5.º del Grado en Medicina · Universidad Miguel Hernández de Elche",
+  "h1": "Aprende Pediatría *atendiendo, calculando y recordando*",
+  "lede": "Preguntas que se adaptan a lo que sabes, familias simuladas por voz, un laboratorio de crecimiento, desarrollo y dosis, un tutor oral y simulacros con la regla de puntuación de la guía docente.",
+  "logo_icon": "child",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "i18n.js",
+    "curriculum.js",
+    "oms.js",
+    "banco.js",
+    "casos.js",
+    "orales.js",
+    "evalua.js",
+    "nucleo.js",
+    "lab.js",
+    "ui.js"
+  ],
+  "i18n": {
+    "en": {
+      "title": "PediatrIA · Paediatrics I, from its course guide",
+      "eyebrow": "Paediatrics I · 5th year, Degree in Medicine · Miguel Hernández University of Elche",
+      "h1": "Learn Paediatrics by *seeing families, calculating and recalling*",
+      "lede": "Questions that adapt to what you know, simulated families by voice, a growth, development and dosing laboratory, an oral tutor and mock exams with the course guide's scoring rule."
+    },
+    "pt": {
+      "title": "PediatrIA · Pediatria I, a partir do guia docente",
+      "eyebrow": "Pediatria I · 5.º ano do curso de Medicina · Universidade Miguel Hernández de Elche",
+      "h1": "Aprenda Pediatria *a atender, a calcular e a recordar*",
+      "lede": "Perguntas que se adaptam ao que sabe, famílias simuladas por voz, um laboratório de crescimento, desenvolvimento e doses, um tutor oral e simulações de exame com a regra de pontuação do guia docente."
+    }
+  },
+  "authors": [
+    {
+      "name": "Fernando Borrás Rocher",
+      "given": "Fernando",
+      "family": "Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FB"
+    },
+    {
+      "name": "Ana del Pilar Nso Roca",
+      "given": "Ana del Pilar",
+      "family": "Nso Roca",
+      "orcid": "0000-0002-0601-0213",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "AN"
+    },
+    {
+      "name": "María Asunción Fuerte Segura",
+      "given": "María Asunción",
+      "family": "Fuerte Segura",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "MF"
+    },
+    {
+      "name": "Caridad Tapia Collados",
+      "given": "Caridad",
+      "family": "Tapia Collados",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "CT"
+    },
+    {
+      "name": "Francisco Javier González de Dios",
+      "given": "Francisco Javier",
+      "family": "González de Dios",
+      "orcid": "0000-0002-1061-4132",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FG"
+    },
+    {
+      "name": "Eva María García Cantó",
+      "given": "Eva María",
+      "family": "García Cantó",
+      "orcid": "0000-0002-4069-4532",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "EG"
+    },
+    {
+      "name": "Francisco José Sánchez Ferrer",
+      "given": "Francisco José",
+      "family": "Sánchez Ferrer",
+      "orcid": "0000-0003-2984-5165",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FS"
+    },
+    {
+      "name": "María Teresa Pastor Fajardo",
+      "given": "María Teresa",
+      "family": "Pastor Fajardo",
+      "orcid": "0000-0001-5991-0752",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "MP"
+    },
+    {
+      "name": "José Pastor Rosado",
+      "given": "José",
+      "family": "Pastor Rosado",
+      "orcid": "0000-0003-0273-7877",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "JP"
+    },
+    {
+      "name": "Rosario María Vázquez Gomis",
+      "given": "Rosario María",
+      "family": "Vázquez Gomis",
+      "orcid": "0000-0003-3839-5194",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "RV"
+    },
+    {
+      "name": "César Gavilán Martín",
+      "given": "César",
+      "family": "Gavilán Martín",
+      "orcid": "0000-0003-0923-4260",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "CG"
+    },
+    {
+      "name": "Pedro Jesús Alcalá Minagorre",
+      "given": "Pedro Jesús",
+      "family": "Alcalá Minagorre",
+      "orcid": "0000-0003-4737-5638",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "PA"
+    },
+    {
+      "name": "María Belén García Avilés",
+      "given": "María Belén",
+      "family": "García Avilés",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "MG"
+    },
+    {
+      "name": "Patricia Andreo Lillo",
+      "given": "Patricia",
+      "family": "Andreo Lillo",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "PA"
+    },
+    {
+      "name": "Óscar Manrique Moral",
+      "given": "Óscar",
+      "family": "Manrique Moral",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "ÓM"
+    },
+    {
+      "name": "Francisco Vicente Carratalá Marco",
+      "given": "Francisco Vicente",
+      "family": "Carratalá Marco",
+      "orcid": "0000-0002-2597-9038",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FC"
+    },
+    {
+      "name": "María Jesús Ferrández Berenguer",
+      "given": "María Jesús",
+      "family": "Ferrández Berenguer",
+      "orcid": null,
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "MF"
+    }
+  ],
+  "idea_credit": "Construida a partir de la Guía Docente de la asignatura 1945 Pediatría I (curso 2026-2027); su profesorado firma como coautor."
+}
